@@ -1,6 +1,6 @@
 # Hi, I'm Mahalakshmi Selvam 👋
 
-MBA student in **Human Resources & Business Analytics** at Solamalai College of Engineering, Madurai. I am interested in HR analytics, talent acquisition, data analysis, and business intelligence, and I am open to opportunities in Madurai (on-site/hybrid).
+MBA student in **Human Resources & Business Analytics** at Solamalai College of Engineering, Madurai. I am interested in HR analytics, talent acquisition, data analysis, and business intelligence, and I am open to opportunities in all locations.
 
 ## Skills
 - Human Resource Management · Talent Acquisition · HR Analytics
