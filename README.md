@@ -1,6 +1,6 @@
 # Hi, I'm Mahalakshmi Selvam 👋
 
-MBA student in **Human Resources & Business Analytics** at Solamalai College of Engineering, Madurai. I am interested in HR analytics, talent acquisition, data analysis, and business intelligence, and I am open to opportunities in all locations.
+MBA student in **Human Resources & Business Analytics** at Solamalai College of Engineering, Madurai.
 
 ## Skills
 - Human Resource Management · Talent Acquisition · HR Analytics
@@ -17,10 +17,12 @@ MBA student in **Human Resources & Business Analytics** at Solamalai College of 
 - **Generative AI in Talent Acquisition – Enhancing Hiring or Reinforcing Bias**
 
 ## Education
-- **MBA, Human Resources & Business Analytics** — Solamalai College of Engineering, Madurai (2025–2027)
-- **BBA** — CSI College, Madurai (2022–2025)
+- **MBA, Human Resources & Business Analytics** – Solamalai College of Engineering, Madurai (2025–2027)
+- **BBA** – CSI College, Madurai (2022–2025)
 
 ## Certifications
+- Tata Data Visualisation: Empowering Business with Effective Insights — Virtual Job Simulation, Tata (Forage), Dec 2026
+- Tata GenAI Powered Data Analytics — Virtual Job Simulation, Tata (Forage), Dec 2026
 - Data Analysis Using Python — IBM Skills Network
 - Data Visualization Using Python — IBM Skills Network
 - Data Visualization with R — IBM Skills Network
