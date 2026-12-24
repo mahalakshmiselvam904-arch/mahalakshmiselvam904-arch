@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Mahalakshmi Selvam 👋
 
-<!--
-**mahalakshmiselvam904-arch/mahalakshmiselvam904-arch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MBA student in **Human Resources & Business Analytics** at Solamalai College of Engineering, Madurai. I am interested in HR analytics, talent acquisition, data analysis, and business intelligence, and I am open to opportunities in Madurai (on-site/hybrid).
 
-Here are some ideas to get you started:
+## Skills
+- Human Resource Management · Talent Acquisition · HR Analytics
+- Business Analytics · Business Intelligence · Dashboard Development
+- Microsoft Power BI · Advanced Excel · Data Visualization
+- Python · R · IBM SPSS Modeler
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Internship Experience
+- **HR Intern — Tarcin Robotics** (Jun–Jul 2026)
+- **HR Intern — Amir Polymers** (Mar–Apr 2025)
+
+## Academic Projects
+- **AI-Based Attrition Selection Application**
+- **Generative AI in Talent Acquisition – Enhancing Hiring or Reinforcing Bias**
+
+## Education
+- **MBA, Human Resources & Business Analytics** — Solamalai College of Engineering, Madurai (2025–2027)
+- **BBA** — CSI College, Madurai (2022–2025)
+
+## Certifications
+- Data Analysis Using Python — IBM Skills Network
+- Data Visualization Using Python — IBM Skills Network
+- Data Visualization with R — IBM Skills Network
+- Predictive Modelling Using IBM SPSS Modeler — IBM Skills Network
+- Design Thinking, Agile and DevOps — IBM Skills Network
+
+## Connect
+- LinkedIn: https://www.linkedin.com/in/mahalakshmi-selvam-8b3b572b4/
