@@ -21,6 +21,7 @@ MBA student in **Human Resources & Business Analytics** at Solamalai College of 
 - **BBA** – CSI College, Madurai (2022–2025)
 
 ## Certifications
+- Deloitte Data Analytics — Virtual Job Simulation, Deloitte Australia (Forage), Dec 2026
 - Tata Data Visualisation: Empowering Business with Effective Insights — Virtual Job Simulation, Tata (Forage), Dec 2026
 - Tata GenAI Powered Data Analytics — Virtual Job Simulation, Tata (Forage), Dec 2026
 - Data Analysis Using Python — IBM Skills Network
